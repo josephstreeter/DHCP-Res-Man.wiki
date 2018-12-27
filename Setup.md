@@ -3,9 +3,10 @@
 Two SNB shares are required. The first share represents the root directory served by the web server. This share provides a location for the script to export the list files to so that they can be served by the web server. The other share provides remote access the script, configuration file, logs, archive files, and other required files. 
 
 Example:<br>
-\\\server\scripts\ <br>
-\\\server\www <br>
-
+~~~
+\\\server\scripts\
+\\\server\www
+~~~
 Within the scripts share several sub-directories are required for archive,
 logs, script modules, and the groups file. The script itself can be located
 anywhere as long as it is in the same directory as the XML configuration 
