@@ -4,8 +4,8 @@ Two SNB shares are required. The first share represents the root directory serve
 
 Example:<br>
 ~~~
-\\\server\scripts\
-\\\server\www
+\\server\scripts\
+\\server\www
 ~~~
 Within the scripts share several sub-directories are required for archive,
 logs, script modules, and the groups file. The script itself can be located
@@ -14,12 +14,12 @@ file. Its would be recommended to leave the script and configuration file in
 the root of the scripts share.
 
 ~~~ xml
-\\\server\scripts\          <-- Script and configuration file
-\\\server\scripts\Archive\  <-- Contains archived list files 
-\\\server\scripts\Groups\   <-- Contains text file for group name validation
-\\\server\scripts\Logs\     <-- Contains log files created by script
+\\server\scripts\          <-- Script and configuration file
+\\server\scripts\Archive\  <-- Contains archived list files 
+\\server\scripts\Groups\   <-- Contains text file for group name validation
+\\server\scripts\Logs\     <-- Contains log files created by script
 						
-\\\Server\www\	            <-- Contains the list files and is the root dir for IIS
+\\Server\www\	            <-- Contains the list files and is the root dir for IIS
 ~~~
 
 These locations can be changed as long as the configuration file is updated.
