@@ -12,12 +12,14 @@ anywhere as long as it is in the same directory as the XML configuration
 file. Its would be recommended to leave the script and configuration file in 
 the root of the scripts share.
 
+~~~ xml
 \\\server\scripts\          <-- Script and configuration file<br>
 \\\server\scripts\Archive\  <-- Contains archived list files<br> 
 \\\server\scripts\Groups\   <-- Contains text file for group name validation<br>
 \\\server\scripts\Logs\     <-- Contains log files created by script<br>
 						
 \\\Server\www\			  <-- Contains the list files and is the root dir for IIS<br>
+~~~
 
 These locations can be changed as long as the configuration file is updated.
 
