@@ -14,11 +14,13 @@ file. Its would be recommended to leave the script and configuration file in
 the root of the scripts share.
 
 ~~~ xml
+Utility Server
 \\server\scripts\          <-- Script and configuration file
 \\server\scripts\Archive\  <-- Contains archived list files 
 \\server\scripts\Groups\   <-- Contains text file for group name validation
 \\server\scripts\Logs\     <-- Contains log files created by script
-						
+
+Web Server				
 \\Server\www\	           <-- Contains the list files and is the root dir for IIS
 ~~~
 
