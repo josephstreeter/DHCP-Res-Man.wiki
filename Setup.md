@@ -26,14 +26,15 @@ The DHCPServer option tells the script what the primary DHCP server is. The repl
 
 The configuration file will point the script to a number of locations it requires for reading and writing files. These locations can be together, or in different shares on different hosts. The paths can also be local paths if the everything is run from a single host. 
 
-
-> <?xml version="1.0"?>
-><Script>
->  <Config>
->     <DHCPServer>dhcp-01</DHCPServer>
->     <Lists>\\web-01\www</Lists>
->     <Groups>\\util\scripts\groups</Groups>
->     <Logs>\\util\scripts\logs</Logs>
->     <Archive>\\util\scripts\archive</Archive>
->   </Config>
-> </Script>
+~~~ xml
+<?xml version="1.0"?>
+<Script>
+  <Config>
+     <DHCPServer>dhcp-01</DHCPServer>
+     <Lists>\\web-01\www</Lists>
+     <Groups>\\util\scripts\groups</Groups>
+     <Logs>\\util\scripts\logs</Logs>
+     <Archive>\\util\scripts\archive</Archive>
+   </Config>
+ </Script>
+~~~
