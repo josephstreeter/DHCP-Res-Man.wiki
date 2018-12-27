@@ -25,6 +25,7 @@ These locations can be changed as long as the configuration file is updated.
 The DHCPServer option tells the script what the primary DHCP server is. The replication between the primary and secondary DHCP Server(s) is determined through the failover configuration. It is important to specify the primary DHCP server because otherwise changes made on one host could be overwritten by the other. 
 
 The configuration file will point the script to a number of locations it requires for reading and writing files. These locations can be together, or in different shares on different hosts. The paths can also be local paths if the everything is run from a single host. 
+
 ...
 <?xml version="1.0"?>
 <Script>
