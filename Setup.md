@@ -18,7 +18,7 @@ the root of the scripts share.
 \\\server\scripts\Groups\   <-- Contains text file for group name validation<br>
 \\\server\scripts\Logs\     <-- Contains log files created by script<br>
 						
-\\\Server\www\			  <-- Contains the list files and is the root dir for IIS<br>
+\\\Server\www\	            <-- Contains the list files and is the root dir for IIS<br>
 ~~~
 
 These locations can be changed as long as the configuration file is updated.
