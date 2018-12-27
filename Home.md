@@ -6,4 +6,4 @@ The IP lists are created by enumerating the DHCP reservations and grouping them 
 
 ### Releases
 Download the current stable release for production or future development releases for testing
-[[Download|https://github.com/josephstreeter/DHCP-Res-Man/releases]]
+[[Releases Page|https://github.com/josephstreeter/DHCP-Res-Man/releases]]
